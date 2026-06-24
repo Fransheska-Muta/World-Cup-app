@@ -1,0 +1,61 @@
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-color: blueviolet;
+}
+
+.heading{
+  /* border: 2px solid red; */
+  width: 70vw;
+  height: 17vh;
+  display: flex;
+  justify-self: center;
+  justify-content: center;
+  align-items: center;
+  font-size: 150%;
+  color: white
+}
+
+.big-one{
+  /* border: 2px solid red; */
+  height: 83vh
+}
+
+.selection{
+  /* border: 2px solid rgb(255, 251, 0); */
+  height: 30%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+select{
+  width: 30%;
+  height: 30%;
+  border: none;
+  border-radius: 20px;
+  padding-left: 54px;
+
+}
+
+select:focus{
+  border: 5px solid green;
+}
+
+.Image{
+  /* border: 2px solid white; */
+  height: 60%;
+  display: flex;
+  justify-content: center;
+}
+
+@media screen and (max-width: 860px){
+  .heading{
+  font-size: 100%;
+}
+}
